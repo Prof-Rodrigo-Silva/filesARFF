@@ -1,0 +1,15 @@
+@relation cidades
+
+@attribute cliente numeric
+@attribute Cidade {Bage, Pelotas, PoA, Caxias, Canoas}
+@attribute Classe {Positivo, Negativo}
+
+@data
+1,Bage,Positivo
+2,Pelotas,Negativo
+3,PoA,Positivo
+4,Caxias,Positivo
+5,Bage,Negativo
+6,Canoas,Positivo
+7,Bage,Positivo
+8,Pelotas,Negativo
